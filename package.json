@@ -1,0 +1,27 @@
+{
+  "name": "h2-fingerprint-client",
+  "version": "1.0.0",
+  "description": "HTTP/2 fingerprint-aware request library for Node.js — mimics real browser SETTINGS frames, pseudo-header order, and header ordering for research purposes.",
+  "main": "src/index.js",
+  "scripts": {
+    "example": "node examples/basic.js",
+    "compare": "node examples/compare-profiles.js"
+  },
+  "keywords": [
+    "http2",
+    "fingerprint",
+    "h2",
+    "browser",
+    "tls",
+    "anti-bot",
+    "scraping",
+    "research",
+    "settings-frame",
+    "header-order"
+  ],
+  "author": "Israze",
+  "license": "MIT",
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
